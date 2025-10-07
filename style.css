@@ -1,0 +1,46 @@
+.skill {
+    color: red;
+}
+
+.status {
+    color: blue;
+}
+#intro{
+    color: green;
+}
+/* h1{
+    color: black;
+    border: solid black;
+    position: fixed;
+    background-color: greenyellow;
+} */
+/* .link{
+    border: 1px;
+    color: blue;
+    border-color: black;
+    background-color:aquamarine;
+    border-style: solid;
+    text-decoration: none;
+} */
+
+body{
+    box-sizing:border-box;
+    font-family: 'Inter' sans-serif;
+    margin: 0;
+    background-color: #f4f4f9;
+    text-align:justify;
+}
+
+header{
+    position:fixed;
+    top:0;
+    left: 0;
+    width:100%;
+    background-color:#ffff;
+    padding: 20px;
+    box-shadow:0 6px 10px rgba(0,0,0,0.1);
+    z-index:1000;
+}
+main{
+    padding-top:150px;
+}
